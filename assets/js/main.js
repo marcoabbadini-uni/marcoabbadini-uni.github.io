@@ -10,6 +10,18 @@
 		$head = $('head'),
 		$body = $('body');
 
+	// Show the details when a link points directly to a talk or publication.
+	function openLinkedEntry() {
+		var entry = document.getElementById(window.location.hash.slice(1));
+		if (!entry || !entry.matches('#main li')) return;
+
+		var details = entry.querySelector(':scope > details');
+		if (details) details.open = true;
+	}
+
+	window.addEventListener('hashchange', openLinkedEntry);
+	document.addEventListener('DOMContentLoaded', openLinkedEntry);
+
 	// Breakpoints.
 		breakpoints({
 			xlarge:   [ '1281px',  '1680px' ],

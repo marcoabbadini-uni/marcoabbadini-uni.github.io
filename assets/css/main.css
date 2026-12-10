@@ -147,6 +147,17 @@ a {
 .publication-doi a {
   overflow-wrap: anywhere; }
 
+#main li[id] {
+  scroll-margin-top: 1.5rem; }
+#main li:target > strong:first-child {
+  box-shadow: -0.5rem 0 #f56a6a;
+  padding-left: 0.4rem; }
+
+ul.related-publications, ul.related-talks {
+  margin-bottom: 0.75em; }
+ul.related-talks > li + li {
+  margin-top: 0.35em; }
+
 strong, b {
   color: #3d4449;
   font-weight: 600; }
